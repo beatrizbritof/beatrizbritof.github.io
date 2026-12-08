@@ -1,31 +1,144 @@
-<!doctype html><html lang="pt-BR"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102338"><meta name="description" content="Portfólio profissional de Beatriz Brito, com estudos de caso em JavaScript, integração de APIs e aplicações web em tempo real.">
-<title>Beatriz Brito | Desenvolvedora web</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="estilo.css"></head><body id="topo"><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><div class="wrap bar">
- <a class="brand" href="#topo"><span class="bb" aria-hidden="true">bb</span>Beatriz Brito</a>
- <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#perfil">Perfil</a><a href="#contato">Contato</a></nav></div></header><main id="conteudo">
-<section class="hero"><div class="wrap hero-grid">
- <div class="hero-copy"><p class="role">Desenvolvedora web</p>
- <h1>Beatriz Brito<span>.</span></h1>
- <p class="lead">Desenvolvo aplicações em JavaScript, da interface no navegador à troca de dados com o servidor.</p>
- <div class="actions"><a class="button primary" href="#projetos">Explorar projetos</a><a class="hero-social" href="https://github.com/beatrizbritof">GitHub</a><a class="hero-social" href="https://www.linkedin.com/in/beatrizbritofer/">LinkedIn</a></div></div>
- <div class="portrait-stage"><div class="portrait"><img src="assets/beatriz-brito.webp" alt="Beatriz Brito" width="460" height="460" fetchpriority="high"></div></div>
-</div></section>
-<section class="wrap work" id="projetos"><div class="section-heading"><div><p class="label">Portfólio</p><h2>Projetos selecionados</h2></div>
- <p>Do chat em tempo real ao cadastro por API, explore a implementação de cada projeto.</p></div>
- <div class="cards"><article class="card"><a class="card-main" href="watzap.html">
- <div class="cover chat" aria-hidden="true"><div class="mini-chat"><b>Sala de conversa</b><div class="bubble received">Olá, pessoal!</div><div class="bubble sent">Mensagem recebida.</div></div></div><div class="card-info"><p class="meta">Comunicação em tempo real <span> / 2023</span></p>
- <h3>Watzap</h3><p>Chat que distribui mensagens entre os navegadores conectados à mesma sala.</p><span class="case-link">Ler estudo de caso</span></div></a></article><article class="card"><a class="card-main" href="apis-time.html">
- <div class="cover cep" aria-hidden="true"><div class="mini-cep"><b>Consulta de endereço</b><small>CEP</small><strong>01001-000</strong><span>Praça da Sé · São Paulo, SP</span></div></div><div class="card-info"><p class="meta">Integração de serviços <span> / 2023</span></p>
- <h3>APIs Time</h3><p>Consultas de endereço, clima e câmbio que transformam respostas de APIs em informações para quem usa a página.</p><span class="case-link">Ler estudo de caso</span></div></a></article><article class="card"><a class="card-main" href="adopet.html">
- <div class="cover adoption" aria-hidden="true"><div class="mini-pet"><img src="assets/adopet.webp" alt="" loading="lazy"><div><small>Adopet</small><b>Cadastro de<br>interessados</b><span>Formulário de adoção</span></div></div></div><div class="card-info"><p class="meta">Formulários e dados <span> / 2023</span></p>
- <h3>Adopet</h3><p>Cadastro de pessoas interessadas em adoção, com consulta, atualização e exclusão de registros por identificador.</p><span class="case-link">Ler estudo de caso</span></div></a></article><article class="card"><a class="card-main" href="kronus.html">
- <div class="cover shop" aria-hidden="true"><div class="mini-shop"><div>KRÖNUS</div><img src="assets/kronus2-banner.webp" alt="" loading="lazy"></div></div><div class="card-info"><p class="meta">Interface de catálogo <span> / 2022</span></p>
- <h3>Krönus</h3><p>Vitrine de jogos e eletrônicos que combina destaques promocionais, produtos e navegação por páginas.</p><span class="case-link">Ler estudo de caso</span></div></a></article></div></section>
-<section id="perfil" class="profile"><div class="wrap profile-grid"><div><p class="label">Perfil técnico</p><h2>Como trabalho <br>com a web</h2></div>
- <div class="skills"><div><h3>Interfaces</h3><p>Organizo páginas, formulários e estados de interação com HTML, CSS e JavaScript. No Krönus, esses recursos dão forma à navegação do catálogo.</p></div>
- <div><h3>Integração de dados</h3><p>Uso requisições HTTP para conectar formulários a serviços. O APIs Time apresenta dados de consulta e o Adopet percorre o ciclo de um cadastro.</p></div>
- <div><h3>Comunicação por eventos</h3><p>No Watzap, conecto o navegador a um servidor Node.js com Socket.IO para distribuir as mensagens entre os participantes da sala.</p></div></div>
- </div></section></main><footer id="contato"><div class="wrap contact"><div><span class="label">Contato profissional</span><h2>Fale comigo.</h2></div>
- <div class="contact-links"><a href="https://www.linkedin.com/in/beatrizbritofer/"><strong>LinkedIn</strong><span>/in/beatrizbritofer/</span></a><a href="https://github.com/beatrizbritof"><strong>GitHub</strong><span>@beatrizbritof</span></a></div></div></footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#102338">
+    <meta name="description"
+        content="Portfólio profissional de Beatriz Brito, com estudos de caso em JavaScript, integração de APIs e aplicações web em tempo real.">
+    <title>Beatriz Brito | Desenvolvedora web</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body id="topo"><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+        <div class="wrap bar">
+            <a class="brand" href="#topo"><span class="bb" aria-hidden="true">bb</span>Beatriz Brito</a>
+            <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#perfil">Perfil</a><a
+                    href="#contato">Contato</a></nav>
+        </div>
+    </header>
+    <main id="conteudo">
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="role">Desenvolvedora web</p>
+                    <h1>Beatriz Brito<span>.</span></h1>
+                    <p class="lead">Desenvolvo aplicações em JavaScripFt, da interface no navegador à troca de dados com
+                        o servidor.</p>
+                    <div class="actions"><a class="button primary" href="#projetos">Explorar projetos</a><a
+                            class="hero-social" href="https://github.com/beatrizbritof">GitHub</a><a class="hero-social"
+                            href="https://www.linkedin.com/in/beatrizbritofer/">LinkedIn</a></div>
+                </div>
+                <div class="portrait-stage">
+                    <div class="portrait"><img src="assets/beatrizBrito.png" alt="Beatriz Brito" width="460"
+                            height="460" fetchpriority="high"></div>
+                </div>
+            </div>
+        </section>
+        <section class="wrap work" id="projetos">
+            <div class="section-heading">
+                <div>
+                    <p class="label">Portfólio</p>
+                    <h2>Projetos selecionados</h2>
+                </div>
+                <p>Do chat em tempo real ao cadastro por API, explore a implementação de cada projeto.</p>
+            </div>
+            <div class="cards">
+                <article class="card"><a class="card-main" href="watzap.html">
+                        <div class="cover chat" aria-hidden="true">
+                            <div class="mini-chat"><b>Sala de conversa</b>
+                                <div class="bubble received">Olá, pessoal!</div>
+                                <div class="bubble sent">Mensagem recebida.</div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <p class="meta">Comunicação em tempo real <span> / 2023</span></p>
+                            <h3>Watzap</h3>
+                            <p>Chat que distribui mensagens entre os navegadores conectados à mesma sala.</p><span
+                                class="case-link">Ler estudo de caso</span>
+                        </div>
+                    </a></article>
+                <article class="card"><a class="card-main" href="apis-time.html">
+                        <div class="cover cep" aria-hidden="true">
+                            <div class="mini-cep"><b>Consulta de
+                                    endereço</b><small>CEP</small><strong>01001-000</strong><span>Praça da Sé · São
+                                    Paulo, SP</span></div>
+                        </div>
+                        <div class="card-info">
+                            <p class="meta">Integração de serviços <span> / 2023</span></p>
+                            <h3>APIs Time</h3>
+                            <p>Consultas de endereço, clima e câmbio que transformam respostas de APIs em informações
+                                para quem usa a página.</p><span class="case-link">Ler estudo de caso</span>
+                        </div>
+                    </a></article>
+                <article class="card"><a class="card-main" href="adopet.html">
+                        <div class="cover adoption" aria-hidden="true">
+                            <div class="mini-pet"><img src="assets/adopet.webp" alt="" loading="lazy">
+                                <div><small>Adopet</small><b>Cadastro de<br>interessados</b><span>Formulário de
+                                        adoção</span></div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <p class="meta">Formulários e dados <span> / 2023</span></p>
+                            <h3>Adopet</h3>
+                            <p>Cadastro de pessoas interessadas em adoção, com consulta, atualização e exclusão de
+                                registros por identificador.</p><span class="case-link">Ler estudo de caso</span>
+                        </div>
+                    </a></article>
+                <article class="card"><a class="card-main" href="kronus.html">
+                        <div class="cover shop" aria-hidden="true">
+                            <div class="mini-shop">
+                                <div>KRÖNUS</div><img src="assets/kronus2-banner.webp" alt="" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <p class="meta">Interface de catálogo <span> / 2022</span></p>
+                            <h3>Krönus</h3>
+                            <p>Vitrine de jogos e eletrônicos que combina destaques promocionais, produtos e navegação
+                                por páginas.</p><span class="case-link">Ler estudo de caso</span>
+                        </div>
+                    </a></article>
+            </div>
+        </section>
+        <section id="perfil" class="profile">
+            <div class="wrap profile-grid">
+                <div>
+                    <p class="label">Perfil técnico</p>
+                    <h2>Como trabalho <br>com a web</h2>
+                </div>
+                <div class="skills">
+                    <div>
+                        <h3>Interfaces</h3>
+                        <p>Organizo páginas, formulários e estados de interação com HTML, CSS e JavaScript. No Krönus,
+                            esses recursos dão forma à navegação do catálogo.</p>
+                    </div>
+                    <div>
+                        <h3>Integração de dados</h3>
+                        <p>Uso requisições HTTP para conectar formulários a serviços. O APIs Time apresenta dados de
+                            consulta e o Adopet percorre o ciclo de um cadastro.</p>
+                    </div>
+                    <div>
+                        <h3>Comunicação por eventos</h3>
+                        <p>No Watzap, conecto o navegador a um servidor Node.js com Socket.IO para distribuir as
+                            mensagens entre os participantes da sala.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="contato">
+        <div class="wrap contact">
+            <div><span class="label">Contato profissional</span>
+                <h2>Fale comigo.</h2>
+            </div>
+            <div class="contact-links"><a
+                    href="https://www.linkedin.com/in/beatrizbritofer/"><strong>LinkedIn</strong><span>/in/beatrizbritofer/</span></a><a
+                    href="https://github.com/beatrizbritof"><strong>GitHub</strong><span>@beatrizbritof</span></a></div>
+        </div>
+    </footer>
+</body>
+
+</html>
